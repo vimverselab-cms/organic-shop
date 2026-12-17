@@ -1,0 +1,26 @@
+{
+  "title": "Checkout — Mouban | Cash on delivery in Bangladesh",
+  "description": "Confirm your Mouban order in under a minute. Address, delivery zone and cash on delivery — then send the order on WhatsApp. No account and no card needed.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5634208/pexels-photo-5634208.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Checkout — Mouban",
+    "description": "Cash on delivery across Bangladesh. Confirm your pantry order on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Checkout — Mouban",
+    "description": "Cash on delivery across Bangladesh. Confirm your pantry order on WhatsApp."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF5E9\" id=\"theme-color-meta\">"
+  ]
+}

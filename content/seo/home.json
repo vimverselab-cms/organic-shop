@@ -1,0 +1,50 @@
+{
+  "title": "Mouban — Pure food, the way nature made it",
+  "description": "Raw Sundarbans honey, hand-churned A2 ghee, cold-pressed mustard oil, dates, nuts and pantry staples. Lab-tested, bottled in small batches in Dhaka. Order on WhatsApp with cash on delivery.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5634208/pexels-photo-5634208.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Mouban — Pure food, the way nature made it",
+    "description": "Raw honey, A2 ghee, cold-pressed oil and a considered pantry. Small batches, lab-tested, delivered nationwide in Bangladesh.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Mouban — Pure food, the way nature made it",
+    "description": "Raw honey, A2 ghee, cold-pressed oil and a considered pantry from Bangladesh."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Mouban",
+    "description": "Organic and natural food brand in Dhaka selling raw honey, A2 ghee, cold-pressed oils, dates, nuts, rice, pulses, spices and herbal tea with WhatsApp ordering and cash on delivery.",
+    "image": "https://images.pexels.com/photos/5634208/pexels-photo-5634208.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "url": "https://mouban.com.bd/",
+    "telephone": "+8801817807594",
+    "priceRange": "৳৳",
+    "currenciesAccepted": "BDT",
+    "paymentAccepted": "Cash on Delivery",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House 27, Road 11, Banani",
+      "addressLocality": "Dhaka",
+      "postalCode": "1213",
+      "addressCountry": "BD"
+    },
+    "openingHours": "Sa-Th 09:00-20:00",
+    "sameAs": [
+      "https://facebook.com/",
+      "https://instagram.com/",
+      "https://youtube.com/"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF5E9\" id=\"theme-color-meta\">"
+  ]
+}

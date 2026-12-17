@@ -1,0 +1,16 @@
+{
+  "name": "Mouban",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Mouban",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

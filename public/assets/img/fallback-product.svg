@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Mouban jar illustration">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8EFDD"/><stop offset="1" stop-color="#EADBBE"/>
+    </linearGradient>
+    <linearGradient id="honey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3C574"/><stop offset="1" stop-color="#D68F27"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#paper)"/>
+  <circle cx="300" cy="300" r="212" fill="#F4E7CE" opacity=".55"/>
+  <path d="M300 96c0 70-18 116-64 150 62 20 96 62 96 132" fill="none" stroke="#C7B48D" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g>
+    <rect x="232" y="176" width="136" height="42" rx="14" fill="#1F3A2B"/>
+    <rect x="244" y="196" width="112" height="18" rx="7" fill="#2F5440" opacity=".8"/>
+    <path d="M218 232c0-14 12-24 26-24h112c14 0 26 10 26 24v168c0 40-24 64-60 64h-44c-36 0-60-24-60-64V232Z" fill="#FDF7EA" stroke="#DCCBAD" stroke-width="3"/>
+    <path d="M230 300h140v96c0 31-18 50-46 50h-48c-28 0-46-19-46-50v-96Z" fill="url(#honey)"/>
+    <path d="M238 268h124" stroke="#E7D8BA" stroke-width="3" stroke-linecap="round"/>
+    <rect x="252" y="330" width="96" height="70" rx="8" fill="#FBF5E9" opacity=".94"/>
+    <text x="300" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#1F3A2B">Mouban</text>
+    <text x="300" y="380" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.5" letter-spacing="2.4" fill="#6F6A59">PURE PANTRY</text>
+    <path d="M264 388h72" stroke="#E0D3B8"/>
+    <text x="300" y="400" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="7.5" letter-spacing="1.6" fill="#C9821F">SMALL BATCH</text>
+  </g>
+  <g fill="none" stroke="#3F6B3A" stroke-width="2" stroke-linecap="round" opacity=".8">
+    <path d="M146 424c22-30 40-42 62-52"/>
+    <path d="M168 402c-2-12 2-20 10-26 2 10 0 18-10 26Z" fill="#DDE7D2"/>
+    <path d="M186 388c8-6 16-8 24-6-6 8-14 12-24 6Z" fill="#DDE7D2"/>
+  </g>
+  <text x="300" y="536" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#6F6A59">photo coming soon</text>
+</svg>

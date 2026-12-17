@@ -1,0 +1,40 @@
+{
+  "title": "Product details — Mouban | Raw honey, ghee & pantry",
+  "description": "Choose a weight, read the purity notes and order Mouban raw honey, A2 ghee, cold-pressed oil, dates or pantry staples on WhatsApp with cash on delivery.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5634208/pexels-photo-5634208.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Mouban — the pantry, jar by jar",
+    "description": "Raw honey, A2 ghee, cold-pressed oil and a considered pantry from Bangladesh.",
+    "type": "product"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Mouban — the pantry, jar by jar",
+    "description": "Raw honey, A2 ghee, cold-pressed oil and a considered pantry from Bangladesh."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Mouban",
+    "url": "https://mouban.com.bd/",
+    "telephone": "+8801817807594",
+    "paymentAccepted": "Cash on Delivery",
+    "currenciesAccepted": "BDT",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House 27, Road 11, Banani",
+      "addressLocality": "Dhaka",
+      "addressCountry": "BD"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF5E9\" id=\"theme-color-meta\">"
+  ]
+}

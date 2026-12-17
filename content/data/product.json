@@ -1,0 +1,344 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Raw, lab-tested & bottled in small batches",
+  "link2": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Order on WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text2": "Mouban",
+  "text3": "মৌবন",
+  "text4": "· pure pantry",
+  "link4": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Honey",
+    "href": "/?cat=Honey#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Ghee & Oil",
+    "href": "/?cat=Ghee%20%26%20Oil#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Dates & Nuts",
+    "href": "/?cat=Dates%20%26%20Nuts#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Combos",
+    "href": "/#combos",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Our Story",
+    "href": "/#story",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "0",
+  "link10": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Pantry",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Product",
+  "image1": {
+    "src": "/assets/img/fallback-product.svg",
+    "alt": "Product photograph",
+    "title": null,
+    "width": 1000,
+    "height": 1000,
+    "loading": "eager"
+  },
+  "text7": "Pantry",
+  "text8": "Origin",
+  "text9": "Loading the jar…",
+  "text10": "Lab tested",
+  "text11": "In stock · ships in 1–2 days",
+  "text12": "Choose a weight",
+  "text13": "1",
+  "text14": "per jar",
+  "text15": "Add to bag",
+  "text16": "Order on WhatsApp",
+  "text17": "Inside Dhaka",
+  "text18": "৳70",
+  "text19": "· outside",
+  "text20": "৳150",
+  "text21": "Cash on delivery",
+  "text22": "Money-back guarantee",
+  "text23": "Sealed glass jar",
+  "text24": "That jar has left the shelf.",
+  "text25": "The link may be old, or the product may have sold out for the season. The rest of the pantry is still here.",
+  "link12": {
+    "text": "Browse the pantry",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text26": "Same shelf",
+  "text27": "You may also like",
+  "link14": {
+    "text": "See everything",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text28": "৳0",
+  "text29": "Add to bag",
+  "image2": {
+    "src": "/assets/img/fallback-product.svg",
+    "alt": "Product photograph enlarged",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text30": "Mouban information and contact",
+  "text31": "Harvest notes",
+  "text32": "New batches, quiet offers & recipes — one message a month.",
+  "link15": {
+    "text": "Get offers on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text33": "Mouban",
+  "text34": "মৌবন",
+  "text35": "· pure pantry",
+  "text36": "A small organic pantry in Dhaka. Raw honey, hand-churned ghee, cold-pressed oil and the staples we grew up eating — bottled honestly, in batches you can trace.",
+  "text37": "Shop",
+  "link16": {
+    "text": "Honey",
+    "href": "/?cat=Honey#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Ghee & oil",
+    "href": "/?cat=Ghee%20%26%20Oil#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Dates & nuts",
+    "href": "/?cat=Dates%20%26%20Nuts#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Rice & pulses",
+    "href": "/?cat=Rice%20%26%20Pulses#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Spices",
+    "href": "/?cat=Spices#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Herbal tea",
+    "href": "/?cat=Tea#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Combo packs",
+    "href": "/#combos",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Monthly box",
+    "href": "/#subscribe",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text38": "Help",
+  "link24": {
+    "text": "How to order",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Delivery charges",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Money-back guarantee",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Purity tests",
+    "href": "/#purity",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Contact",
+  "text40": "WhatsApp",
+  "link31": {
+    "text": "+8801817807594",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link32": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "hello@mouban.com.bd",
+    "href": "mailto:hello@mouban.com.bd",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "House 27, Road 11, Banani, Dhaka 1213",
+  "text42": "Saturday – Thursday, 9:00 am – 8:00 pm",
+  "text43": "01",
+  "text44": "Choose your jars",
+  "text45": "Pick a weight on the card",
+  "text46": "02",
+  "text47": "Add to bag",
+  "text48": "Saved on this device",
+  "text49": "03",
+  "text50": "Send on WhatsApp",
+  "text51": "Address + cash on delivery",
+  "text52": "04",
+  "text53": "We confirm & deliver",
+  "text54": "Inside Dhaka in a day",
+  "text55": "2026",
+  "text56": "Mouban",
+  "text57": ". Handcrafted in Dhaka.",
+  "link34": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Refund",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text58": "Cash on delivery",
+  "text59": "Nationwide",
+  "text60": "Lab tested",
+  "link38": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

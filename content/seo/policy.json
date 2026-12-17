@@ -1,0 +1,26 @@
+{
+  "title": "Privacy, terms, refund & delivery — Mouban",
+  "description": "Mouban's privacy policy, terms of sale, refund and return rules, and delivery policy for Bangladesh. Orders are confirmed manually on WhatsApp with cash on delivery.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5634208/pexels-photo-5634208.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, terms, refund & delivery — Mouban",
+    "description": "The practical rules behind a small pantry: privacy, terms of sale, refunds and delivery across Bangladesh.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Privacy, terms, refund & delivery — Mouban",
+    "description": "The practical rules behind a small pantry in Dhaka."
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF5E9\" id=\"theme-color-meta\">"
+  ]
+}
